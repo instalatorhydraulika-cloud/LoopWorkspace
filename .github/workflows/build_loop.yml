@@ -190,7 +190,7 @@ jobs:
   build:
     name: Build
     needs: [check_certs, check_status]
-    runs-on: xcode-27
+    runs-on: [self-hosted, xcode-27]
     permissions:
       contents: write
     if:
